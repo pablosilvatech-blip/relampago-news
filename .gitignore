@@ -1,0 +1,14 @@
+# Dependencies
+cms/node_modules/
+
+# Strapi secrets and local state
+cms/.env
+cms/.tmp/
+cms/.strapi/
+cms/database/*.db
+cms/database/*.db-journal
+cms/.strapi-updater.json
+
+# OS
+.DS_Store
+Thumbs.db
